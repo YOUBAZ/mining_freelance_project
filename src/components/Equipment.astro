@@ -1,0 +1,29 @@
+---
+import { url } from '../lib/site.js'
+const { t } = Astro.props
+const P = t.products
+const E = P.equipment
+---
+<section id="equipment">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">{P.eyebrow}</div>
+      <h2>{E.title}</h2>
+      <p class="lead">{E.lead}</p>
+    </div>
+    <div class="prod eq">
+      {E.items.map((p, i) => (
+        <div class:list={['reveal', i && `d${i}`, 'pcard']}>
+          <div class="ph">
+            <img class="phbg" src={url(p.img)} alt="" aria-hidden="true" />
+            <img class="phfg" src={url(p.img)} alt={p.title} loading="lazy" />
+          </div>
+          <div class="body">
+            <h3>{p.title}</h3>
+            <p>{p.text}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

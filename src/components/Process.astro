@@ -1,0 +1,20 @@
+---
+const { t } = Astro.props
+---
+<section id="process">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">{t.process.eyebrow}</div>
+      <h2>{t.process.h2}</h2>
+    </div>
+    <div class="steps">
+      {t.process.items.map((s, i) => (
+        <div class:list={['reveal', i && `d${i}`, 'step']}>
+          <b>{s.n}</b>
+          <h3>{s.title}</h3>
+          <p>{s.text}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

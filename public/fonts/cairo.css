@@ -1,4 +1,4 @@
 /* Cairo, self-hosted (SIL OFL) */
-@font-face{font-family:'Cairo';font-style:normal;font-weight:200 900;font-display:swap;src:url('/fonts/cairo-arabic-400.woff2') format('woff2');}
-@font-face{font-family:'Cairo';font-style:normal;font-weight:200 900;font-display:swap;src:url('/fonts/cairo-latin-ext-400.woff2') format('woff2');}
-@font-face{font-family:'Cairo';font-style:normal;font-weight:200 900;font-display:swap;src:url('/fonts/cairo-latin-400.woff2') format('woff2');}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:200 900;font-display:swap;src:url('cairo-arabic-400.woff2') format('woff2');}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:200 900;font-display:swap;src:url('cairo-latin-ext-400.woff2') format('woff2');}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:200 900;font-display:swap;src:url('cairo-latin-400.woff2') format('woff2');}

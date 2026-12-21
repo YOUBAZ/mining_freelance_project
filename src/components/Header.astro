@@ -1,0 +1,26 @@
+---
+import Logo from './Logo.astro'
+import { url } from '../lib/site.js'
+const { t, lang } = Astro.props
+---
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <Logo />
+      <span class="txt">
+        <span class="mae">MAE</span>
+        <span class="rule"></span>
+        <span class="sub">METALS GROUP</span>
+      </span>
+    </a>
+    <nav>
+      <ul>
+        {t.nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+      </ul>
+    </nav>
+    <div class="hact">
+      <a class="lang" href={url(lang === 'ar' ? '/en/' : '/ar/')}>{t.langLabel}</a>
+      <a class="btn" href="#contact">{t.headerCta}</a>
+    </div>
+  </div>
+</header>

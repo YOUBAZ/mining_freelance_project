@@ -1,0 +1,59 @@
+---
+import Icon from './Icon.astro'
+import { WHATSAPP, FACEBOOK, MAP, EMAIL, url } from '../lib/site.js'
+const { t } = Astro.props
+const fb = t.footerBlock
+// Positions in contact.items: office, sites, WhatsApp, mobile, landline, email.
+const items = t.contact.items
+const office = items[0]
+const wa = items[2]
+const tel = items[4]
+const mail = items[5]
+const socials = [
+  { icon: 'fb', href: FACEBOOK, label: 'Facebook', ext: true },
+  { icon: 'wa', href: WHATSAPP, label: 'WhatsApp', ext: true },
+  { icon: 'mail', href: 'mailto:' + EMAIL, label: 'Email', ext: false },
+  { icon: 'pin', href: MAP, label: 'Location', ext: true },
+]
+---
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fbrand">
+        <a href="#top" class="flogo" aria-label="MAE Metals Group">
+          <img src={url('/img/mae-logo-light.png')} alt="MAE Metals Group" />
+        </a>
+        <p>{fb.tagline}</p>
+        <div class="fsocial">
+          {socials.map((s) => (
+            <a href={s.href} aria-label={s.label} target={s.ext ? '_blank' : undefined} rel={s.ext ? 'noopener noreferrer' : undefined}>
+              <Icon name={s.icon} />
+            </a>
+          ))}
+        </div>
+      </div>
+      <div class="fcol">
+        <h4>{fb.quick}</h4>
+        <ul>
+          {t.nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>{fb.contact}</h4>
+        <ul>
+          <li><a href={WHATSAPP} target="_blank" rel="noopener noreferrer" dir="ltr">{wa.value}</a></li>
+          <li><span dir="ltr">{tel.value}</span></li>
+          <li><a href={'mailto:' + EMAIL}>{mail.value}</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h4>{fb.office}</h4>
+        <p class="faddr">{office.value}</p>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>{fb.rights}</span>
+      <span dir="ltr">www.maemetalsgroup.com</span>
+    </div>
+  </div>
+</footer>

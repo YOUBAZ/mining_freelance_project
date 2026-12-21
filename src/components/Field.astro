@@ -1,0 +1,27 @@
+---
+import { url } from '../lib/site.js'
+const { t } = Astro.props
+---
+<section id="field" class="fieldsec">
+  <div class="wrap">
+    <div class="reveal fhead">
+      <span class="pill"><i class="pdot"></i>{t.field.pill}</span>
+      <h2>{t.field.h2}</h2>
+      <p class="lead">{t.field.lead}</p>
+    </div>
+    <div class="fgal">
+      {t.field.items.map((f, i) => (
+        <div class:list={['reveal', i && `d${i}`, 'fcard']}>
+          <div class="fph">
+            <img src={url(f.img)} alt={f.title} loading="lazy" />
+            <span class="fchip"><i class="pdot"></i>{f.place}</span>
+          </div>
+          <div class="fbody">
+            <h3>{f.title}</h3>
+            <p>{f.desc}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,41 @@
+---
+import Icon from './Icon.astro'
+import { WHATSAPP, FACEBOOK, MAP, EMAIL } from '../lib/site.js'
+const { t } = Astro.props
+const links = [
+  { icon: 'wa', href: WHATSAPP, label: t.contact.wa, ext: true },
+  { icon: 'fb', href: FACEBOOK, label: t.contact.facebook, ext: true },
+  { icon: 'pin', href: MAP, label: t.contact.map, ext: true },
+  { icon: 'mail', href: 'mailto:' + EMAIL, label: t.contact.mail, ext: false },
+]
+---
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">{t.contact.eyebrow}</div>
+      <h2>{t.contact.h2}</h2>
+      <p class="lead">{t.contact.lead}</p>
+    </div>
+    <div class="cgrid">
+      <div class="reveal clist">
+        {t.contact.items.map((c) => (
+          <div>
+            <span>{c.label}</span>
+            <strong dir={c.ltr ? 'ltr' : undefined}>{c.value}</strong>
+          </div>
+        ))}
+      </div>
+      <div class="reveal d2">
+        <p class="lead" style="margin-top:0">{t.contact.ask}</p>
+        <div class="cicons">
+          {links.map((l) => (
+            <a class="cicon" href={l.href} target={l.ext ? '_blank' : undefined} rel={l.ext ? 'noopener noreferrer' : undefined}>
+              <i><Icon name={l.icon} /></i>
+              <span>{l.label}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

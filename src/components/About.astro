@@ -1,0 +1,43 @@
+---
+import { ABOUT_GALLERY, url } from '../lib/site.js'
+const { t } = Astro.props
+const gallery = ABOUT_GALLERY.map(url)
+---
+<section id="about" class="aboutsec">
+  <div class="wrap aboutgrid">
+    <div class="reveal aboutcopy">
+      <span class="pill"><i class="pdot"></i>{t.about.pill}</span>
+      <h2>{t.about.h2}</h2>
+      <p class="lead">{t.about.p1}</p>
+      <p class="lead">{t.about.p2}</p>
+      <div class="stats3">
+        {t.stats.map((s) => (
+          <div class="scard">
+            <b dir="ltr">{s.value}{s.plus ? '+' : ''}</b>
+            <span>{s.label}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+    <div class="reveal d1 aboutmedia">
+      <div class="am-frame">
+        <div class="am-media">
+          <img class="am-bg" src={gallery[0]} alt="" aria-hidden="true" />
+          <img class="am-main" src={gallery[0]} alt="" />
+          <span class="am-chip">{t.about.caption}</span>
+        </div>
+        <div class="am-thumbs" role="tablist" aria-label={t.about.h2}>
+          {gallery.map((src, i) => (
+            <button type="button" class={i === 0 ? 'on' : ''} aria-pressed={String(i === 0)}>
+              <img src={src} alt="" loading="lazy" />
+            </button>
+          ))}
+        </div>
+        <div class="am-arrows">
+          <button type="button" aria-label="prev">&#8249;</button>
+          <button type="button" aria-label="next">&#8250;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
