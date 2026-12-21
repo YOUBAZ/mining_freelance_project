@@ -1,8 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
+// '/' by default. The GitHub Pages workflow passes the repository sub-folder.
+const base = (process.env.BASE_PATH || '').replace(/\/+$/, '') + '/'
+
 export default defineConfig({
-  base: '/',
+  base,
   plugins: [react()],
   build: {
     rollupOptions: {

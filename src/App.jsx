@@ -6,6 +6,10 @@ import { useTranslation } from 'react-i18next'
 import { LANG } from './i18n.js'
 import { WHATSAPP, EMAIL, FACEBOOK, MAP } from './copy.js'
 
+// Sub-folder the site is served from ('' at a domain root), set by Vite's base.
+const BASE = import.meta.env.BASE_URL.replace(/\/$/, '')
+const url = (path) => BASE + path
+
 
 function Header() {
   const { t } = useTranslation()
@@ -35,7 +39,7 @@ function Header() {
           </ul>
         </nav>
         <div className="hact">
-          <a className="lang" href={(LANG === 'ar' ? '/en/' : '/ar/') + (typeof window !== 'undefined' ? window.location.hash : '')}>{t('langLabel')}</a>
+          <a className="lang" href={url(LANG === 'ar' ? '/en/' : '/ar/') + (typeof window !== 'undefined' ? window.location.hash : '')}>{t('langLabel')}</a>
           <a className="btn" href="#contact">{t('headerCta')}</a>
         </div>
       </div>
@@ -47,7 +51,7 @@ function Hero() {
   const { t } = useTranslation()
   return (
     <div className="hero">
-      <img src="/img/hero.jpg" alt="معدات تعدين في موقع عمل مصري" />
+      <img src={url('/img/hero.jpg')} alt="معدات تعدين في موقع عمل مصري" />
       <div className="wrap inner">
         <h1>{t('hero.h1')}</h1>
         <p>{t('hero.p')}</p>
@@ -76,7 +80,7 @@ function Stats() {
   )
 }
 
-const ABOUT_GALLERY = ['/img/about.jpg', '/img/gold-hand.jpg', '/img/a1-sponge.jpg', '/img/a2-ore-rock.jpg', '/img/a3-sample.jpg', '/img/a4-ore-hand.jpg']
+const ABOUT_GALLERY = ['/img/about.jpg', '/img/gold-hand.jpg', '/img/a1-sponge.jpg', '/img/a2-ore-rock.jpg', '/img/a3-sample.jpg', '/img/a4-ore-hand.jpg'].map(url)
 
 function About() {
   const { t, i18n } = useTranslation()
@@ -155,7 +159,7 @@ function Field() {
             return (
               <Reveal key={f.img} delay={i} className="fcard">
                 <div className="fph">
-                  <img src={f.img} alt={c.title} loading="lazy" />
+                  <img src={url(f.img)} alt={c.title} loading="lazy" />
                   <span className="fchip"><i className="pdot" />{c.place}</span>
                 </div>
                 <div className="fbody">
@@ -207,7 +211,7 @@ const MATERIAL_GALLERIES = [CARBON_GALLERY, JINCHAN_GALLERY, ['/img/p4c.jpg','/i
 
 function MaterialRow({ p, gallery, idx }) {
   const [active, setActive] = useState(0)
-  const imgs = gallery && gallery.length ? gallery : ['/img/p1c.jpg']
+  const imgs = (gallery && gallery.length ? gallery : ['/img/p1c.jpg']).map(url)
   return (
     <Reveal className={'mrow' + (idx % 2 ? ' rev' : '')}>
       <div className="mrow-media">
@@ -309,8 +313,8 @@ function Equipment() {
           {E.items.map((p, i) => (
             <Reveal key={p.title} className="pcard" delay={i}>
               <div className="ph">
-                <img className="phbg" src={p.img} alt="" aria-hidden="true" />
-                <img className="phfg" src={p.img} alt={p.title} loading="lazy" />
+                <img className="phbg" src={url(p.img)} alt="" aria-hidden="true" />
+                <img className="phfg" src={url(p.img)} alt={p.title} loading="lazy" />
               </div>
               <div className="body">
                 <h3>{p.title}</h3>
@@ -380,7 +384,7 @@ function Trade() {
           <p className="lead">{t('trade.p')}</p>
         </Reveal>
         <Reveal className="timg" delay={1}>
-          <img src="/img/trade.jpg" alt="" loading="lazy" />
+          <img src={url('/img/trade.jpg')} alt="" loading="lazy" />
         </Reveal>
       </div>
     </section>
@@ -471,7 +475,7 @@ function Footer() {
         <div className="fgrid">
           <div className="fbrand">
             <a href="#top" className="flogo" aria-label="MAE Metals Group">
-              <img src="/img/mae-logo-light.png" alt="MAE Metals Group" />
+              <img src={url('/img/mae-logo-light.png')} alt="MAE Metals Group" />
             </a>
             <p>{fb.tagline}</p>
             <div className="fsocial">
