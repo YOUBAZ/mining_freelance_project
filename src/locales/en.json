@@ -1,0 +1,276 @@
+{
+  "dir": "ltr",
+  "title": "MAE Metals Group | Import and supply for the mining sector",
+  "desc": "MAE Metals Group supplies mining materials and equipment in Egypt: activated carbon, JinChan, sodium cyanide and mercury, with import and international trade coordination.",
+  "nav": [
+    {
+      "href": "#about",
+      "label": "About"
+    },
+    {
+      "href": "#materials",
+      "label": "Materials"
+    },
+    {
+      "href": "#equipment",
+      "label": "Equipment"
+    },
+    {
+      "href": "#services",
+      "label": "Services"
+    },
+    {
+      "href": "#process",
+      "label": "Process"
+    },
+    {
+      "href": "#contact",
+      "label": "Contact"
+    }
+  ],
+  "headerCta": "Request a quote",
+  "langLabel": "عربي",
+  "hero": {
+    "h1": "Gold exploration, mining materials supply and international trade",
+    "p": "An Egyptian group working across gold exploration and drilling, the supply of mining materials and consumables, and international trade, import and export.",
+    "primary": "Browse products",
+    "secondary": "Talk to us"
+  },
+  "stats": [
+    {
+      "value": 15,
+      "label": "Years in the sector, since 2011",
+      "plus": true
+    },
+    {
+      "value": 6,
+      "label": "Countries we import from",
+      "plus": true
+    },
+    {
+      "value": 2,
+      "label": "Sites: Mohandessin and Aswan",
+      "plus": false
+    }
+  ],
+  "about": {
+    "eyebrow": "ABOUT US",
+    "h2": "An Egyptian group specialised in mining and international trade",
+    "p1": "MAE Metals Group has worked since 2011 across gold exploration and drilling, support for mining operations, the sourcing and import of raw materials and industrial supplies, and the management of international trade operations.",
+    "p2": "We act as a trusted commercial link between mining companies and industrial buyers on one side, and approved suppliers in international markets on the other, with professional supply-chain management and clear technical and commercial communication that keeps specifications matched and contractual terms met."
+  },
+  "services": {
+    "eyebrow": "SERVICES",
+    "h2": "What we do",
+    "items": [
+      {
+        "title": "Mining and exploration support",
+        "text": "Supply of the materials and operating consumables behind drilling and mineral processing, with every technical requirement studied and matched to the best available supply channel."
+      },
+      {
+        "title": "Raw material sourcing and import",
+        "text": "Identification of international supply sources and import of selected raw materials and industrial supplies, with careful assessment of specification, origin, documentation and shipping requirements."
+      },
+      {
+        "title": "International trade facilitation",
+        "text": "Building and coordinating commercial relationships between buyers and suppliers across borders, with full transparency on technical and commercial data."
+      },
+      {
+        "title": "Import coordination for clients",
+        "text": "Managing and coordinating import procedures on a client's behalf within a clear framework that sets out responsibilities, required documents, regulatory requirements and commercial terms."
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "PRODUCTS",
+    "h2": "Products and materials of commercial interest",
+    "lead": "Availability, technical specification and supply arrangements are confirmed independently for every order.",
+    "equipment": {
+      "title": "Exploration and mining equipment",
+      "lead": "Equipment that supports exploration work and open-pit operations, matched to the requirements of each site.",
+      "items": [
+        {
+          "img": "/img/eq-drill-excavator.jpg",
+          "title": "Drilling and excavation equipment",
+          "text": "Heavy drilling equipment for exploration and ore extraction work."
+        },
+        {
+          "img": "/img/s2.jpg",
+          "title": "Container shipping",
+          "text": "Preparation and coordination of mining equipment shipments in international containers."
+        },
+        {
+          "img": "/img/s3.jpg",
+          "title": "Crushing and grinding plant",
+          "text": "Crushing and milling equipment for grinding and sizing mineral ore."
+        },
+        {
+          "img": "/img/eq-trucks-haul.jpg",
+          "title": "Heavy transport trucks",
+          "text": "Haulage of ore and equipment across open-pit mining sites."
+        }
+      ]
+    },
+    "materials": {
+      "title": "Mining materials",
+      "lead": "Materials used in extraction and processing, supplied with their technical data and safety requirements.",
+      "items": [
+        {
+          "img": "/img/p1c.jpg",
+          "title": "Activated carbon",
+          "sub": "Activated Carbon · Coconut Shell · 6×12 · Grade 1",
+          "text": "High-hardness granular carbon for gold extraction, steam-activated from coconut shell.",
+          "specs": [
+            "Grade 1 · CTC 62",
+            "Mesh size 6×12",
+            "Iodine number 1200",
+            "Packing 25 kg bags",
+            "Origin India"
+          ]
+        },
+        {
+          "img": "/img/p2c.jpg",
+          "title": "Jinchan",
+          "sub": "Metallic Ore Dressing Agent · JinChan · 25 kg",
+          "text": "A chemical reagent for mineral ore processing: an eco-friendly, lower-toxicity alternative to sodium cyanide for dissolving and extracting gold from oxide and sulphide ores and tailings.",
+          "specs": [
+            "Lower toxicity than sodium cyanide",
+            "Heap leaching and CIP / CIL",
+            "Runs on existing cyanide equipment",
+            "Packing 25 kg (N.W. 25 kg)",
+            "Origin China · ISO 9001:2015"
+          ]
+        },
+        {
+          "img": "/img/p4c.jpg",
+          "title": "Sodium cyanide",
+          "sub": "Sodium Cyanide",
+          "text": "One of the most effective materials in industrial gold extraction.",
+          "specs": [
+            "Origin: Czech Republic and China",
+            "Form: white briquettes"
+          ],
+          "note": "Highly hazardous material: handled and used under strict safety procedures, with protective equipment, training and supervision."
+        },
+        {
+          "img": "/img/p5c.jpg",
+          "title": "Mercury",
+          "sub": "Mercury (Hg)",
+          "text": "Metallic mercury that collects free gold physically by adhesion to the ore particles, then releases it by evaporation, in the traditional gold recovery method.",
+          "specs": [
+            "Packed in steel flasks · UN 2809",
+            "Amalgamation of free gold"
+          ],
+          "note": "Toxic material: protective instructions and safe disposal must be followed, and use requires authorisation and supervision."
+        }
+      ],
+      "eyebrow": "Materials"
+    }
+  },
+  "process": {
+    "eyebrow": "HOW WE WORK",
+    "h2": "From request to delivery",
+    "items": [
+      {
+        "n": "01",
+        "title": "Technical requirements",
+        "text": "Specification, grade, quantity, destination and required documents are defined."
+      },
+      {
+        "n": "02",
+        "title": "Supply source assessment",
+        "text": "Direct contact with suppliers to verify origin, availability, packaging and lead time."
+      },
+      {
+        "n": "03",
+        "title": "Commercial and shipping coordination",
+        "text": "Prices, payment terms, responsibilities and shipping routes aligned."
+      },
+      {
+        "n": "04",
+        "title": "Documents and execution",
+        "text": "Commercial and shipping documents reviewed so clearance and delivery land on schedule."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "WHY MAE",
+    "h2": "Why work with MAE Metals Group",
+    "items": [
+      {
+        "title": "Sector-specific expertise",
+        "text": "A practical understanding of what mining and exploration sites need, alongside the mechanics of import and international trade."
+      },
+      {
+        "title": "Transparent communication",
+        "text": "Technical specifications, contractual terms and documents carried accurately between client and supplier."
+      },
+      {
+        "title": "High flexibility",
+        "text": "Supply and shipping solutions shaped around each project’s conditions and volume."
+      },
+      {
+        "title": "Long-term partnerships",
+        "text": "A commitment to professionalism and reliability, to build commercial relationships that last."
+      }
+    ]
+  },
+  "trade": {
+    "eyebrow": "International trade",
+    "h2": "International trade, from source to site",
+    "p": "We coordinate imports and exports with global markets and follow shipping and documentation through to delivery, on a clear path where every step and every date is known."
+  },
+  "contact": {
+    "eyebrow": "CONTACT",
+    "h2": "Let’s start working together",
+    "lead": "We welcome enquiries from mining companies, exploration firms, industrial buyers, suppliers and international trade partners.",
+    "ask": "Send your request: product name and grade, industrial use, quantity, preferred packaging, destination and timeline. We come back with confirmed specifications and a quotation.",
+    "mail": "Request a quote",
+    "wa": "WhatsApp us",
+    "items": [
+      {
+        "label": "Head office",
+        "value": "7 Queen Zobeida Sq, Ahmed Oraby St, Mohandessin, Giza"
+      },
+      {
+        "label": "Exploration sites",
+        "value": "Alaqi and Edfu, Aswan"
+      },
+      {
+        "label": "WhatsApp",
+        "value": "0103 513 3043",
+        "ltr": true
+      },
+      {
+        "label": "Phone",
+        "value": "0106 342 3553",
+        "ltr": true
+      },
+      {
+        "label": "Landline",
+        "value": "02 3303 2627",
+        "ltr": true
+      },
+      {
+        "label": "Email",
+        "value": "info@maemetalsgroup.com",
+        "ltr": true
+      }
+    ],
+    "map": "Head office location",
+    "facebook": "Facebook page"
+  },
+  "footer": "© 2026 MAE Metals Group. All rights reserved.",
+  "footerBlock": {
+    "tagline": "Mining materials and equipment supply and international trade, from Egypt to global markets.",
+    "quick": "Quick links",
+    "contact": "Contact",
+    "office": "Head office",
+    "rights": "© 2026 MAE Metals Group. All rights reserved."
+  },
+  "field": {
+    "eyebrow": "From the field",
+    "h2": "On site: exploration and drilling",
+    "lead": "Photos from the field: ore, drilling work, surveying and the steps through to the doré bar."
+  }
+}
