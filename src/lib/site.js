@@ -12,8 +12,15 @@ export const IS_PRODUCTION = SITE === PRODUCTION_SITE
 export const url = (path) => BASE + path
 
 export const WHATSAPP = 'https://wa.me/201035133043'
+
+// Text that opens in WhatsApp when a visitor taps the button.
+const WA_TEXT = {
+  ar: 'أهلاً بك في المجموعة المصرية للتعدين.\nيسعدنا تواصلك معنا.\nبرجاء ترك تفاصيل استفسارك: نوع الخدمة أو المنتج، والكمية المطلوبة.\nوسيتواصل معك فريقنا في أقرب وقت ممكن.',
+  en: 'Welcome to MAE Metals Group.\nWe are glad to hear from you.\nPlease leave your inquiry details: the service or product, and the quantity required.\nOur team will get back to you as soon as possible.',
+}
+export const waLink = (lang) => `${WHATSAPP}?text=${encodeURIComponent(WA_TEXT[lang] || WA_TEXT.ar)}`
 export const FACEBOOK = 'https://www.facebook.com/MAEMETALSGROUP'
-export const MAP = 'https://maps.google.com/?q=30.069674,31.201166'
+export const MAP = 'https://maps.google.com/?q=30.0696861,31.2011413'
 export const EMAIL = 'info@maemetalsgroup.com'
 
 export const LANGS = ['ar', 'en']

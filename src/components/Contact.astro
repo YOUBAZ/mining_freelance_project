@@ -1,9 +1,9 @@
 ---
 import Icon from './Icon.astro'
-import { WHATSAPP, FACEBOOK, MAP, EMAIL } from '../lib/site.js'
-const { t } = Astro.props
+import { waLink, FACEBOOK, MAP, EMAIL } from '../lib/site.js'
+const { t, lang } = Astro.props
 const links = [
-  { icon: 'wa', href: WHATSAPP, label: t.contact.wa, ext: true },
+  { icon: 'wa', href: waLink(lang), label: t.contact.wa, ext: true },
   { icon: 'fb', href: FACEBOOK, label: t.contact.facebook, ext: true },
   { icon: 'pin', href: MAP, label: t.contact.map, ext: true },
   { icon: 'mail', href: 'mailto:' + EMAIL, label: t.contact.mail, ext: false },

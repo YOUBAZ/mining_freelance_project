@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro'
-import { WHATSAPP, FACEBOOK, MAP, EMAIL, url } from '../lib/site.js'
-const { t } = Astro.props
+import { waLink, FACEBOOK, MAP, EMAIL, url } from '../lib/site.js'
+const { t, lang } = Astro.props
 const fb = t.footerBlock
 // Positions in contact.items: office, sites, WhatsApp, mobile, landline, email.
 const items = t.contact.items
@@ -11,7 +11,7 @@ const tel = items[4]
 const mail = items[5]
 const socials = [
   { icon: 'fb', href: FACEBOOK, label: 'Facebook', ext: true },
-  { icon: 'wa', href: WHATSAPP, label: 'WhatsApp', ext: true },
+  { icon: 'wa', href: waLink(lang), label: 'WhatsApp', ext: true },
   { icon: 'mail', href: 'mailto:' + EMAIL, label: 'Email', ext: false },
   { icon: 'pin', href: MAP, label: 'Location', ext: true },
 ]
@@ -41,7 +41,7 @@ const socials = [
       <div class="fcol">
         <h4>{fb.contact}</h4>
         <ul>
-          <li><a href={WHATSAPP} target="_blank" rel="noopener noreferrer" dir="ltr">{wa.value}</a></li>
+          <li><a href={waLink(lang)} target="_blank" rel="noopener noreferrer" dir="ltr">{wa.value}</a></li>
           <li><span dir="ltr">{tel.value}</span></li>
           <li><a href={'mailto:' + EMAIL}>{mail.value}</a></li>
         </ul>
