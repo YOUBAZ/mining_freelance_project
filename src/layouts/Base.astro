@@ -1,0 +1,72 @@
+---
+import '../styles.css'
+import { SITE, IS_PRODUCTION, EMAIL, FACEBOOK, MAP, url } from '../lib/site.js'
+
+const { lang, t } = Astro.props
+const URL_AR = SITE + '/ar/'
+const URL_EN = SITE + '/en/'
+const canonical = lang === 'ar' ? URL_AR : URL_EN
+const ogImage = SITE + '/img/og.jpg'
+const favicon =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath d='M60 5 L109 33 L109 87 L60 115 L11 87 L11 33 Z' fill='%230C0C0D' stroke='%23C8A15A' stroke-width='6'/%3E%3Cpath d='M33 79 L33 42 L60 65 L87 42 L87 79' fill='none' stroke='%23C8A15A' stroke-width='11'/%3E%3C/svg%3E"
+
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'MAE Metals Group',
+  url: SITE,
+  logo: SITE + '/img/mae-logo-dark.png',
+  image: ogImage,
+  description: t.desc,
+  email: EMAIL,
+  telephone: '+20 2 3303 2627',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '7 Queen Zobeida Sq, Ahmed Oraby St, Mohandessin',
+    addressLocality: 'Giza',
+    addressCountry: 'EG',
+  },
+  sameAs: [FACEBOOK, MAP],
+}
+---
+<!doctype html>
+<html lang={lang} dir={t.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t.title}</title>
+    <meta name="description" content={t.desc} />
+    {!IS_PRODUCTION && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="icon" href={favicon} />
+    <link rel="apple-touch-icon" href={url('/img/apple-touch-icon.png')} />
+    <meta name="theme-color" content="#0C0C0D" />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="ar" href={URL_AR} />
+    <link rel="alternate" hreflang="en" href={URL_EN} />
+    <link rel="alternate" hreflang="x-default" href={URL_AR} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MAE Metals Group" />
+    <meta property="og:title" content={t.title} />
+    <meta property="og:description" content={t.desc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={lang === 'ar' ? 'ar_EG' : 'en_US'} />
+    <meta property="og:locale:alternate" content={lang === 'ar' ? 'en_US' : 'ar_EG'} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={t.title} />
+    <meta name="twitter:description" content={t.desc} />
+    <meta name="twitter:image" content={ogImage} />
+    <link rel="stylesheet" href={url('/fonts/cairo.css')} />
+    <script type="application/ld+json" id="org-jsonld" is:inline set:html={JSON.stringify(ld)} />
+    <!-- Without JavaScript the scroll-reveal never fires, so show the content. -->
+    <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <slot />
+    <script>
+      import '../scripts/site.js'
+    </script>
+  </body>
+</html>

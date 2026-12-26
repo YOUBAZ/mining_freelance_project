@@ -34,7 +34,8 @@
     "h1": "Gold exploration, mining materials supply and international trade",
     "p": "An Egyptian group working across gold exploration and drilling, the supply of mining materials and consumables, and international trade, import and export.",
     "primary": "Browse products",
-    "secondary": "Talk to us"
+    "secondary": "Talk to us",
+    "alt": "Mining equipment at an Egyptian work site"
   },
   "stats": [
     {
@@ -57,7 +58,9 @@
     "eyebrow": "ABOUT US",
     "h2": "An Egyptian group specialised in mining and international trade",
     "p1": "MAE Metals Group has worked since 2011 across gold exploration and drilling, support for mining operations, the sourcing and import of raw materials and industrial supplies, and the management of international trade operations.",
-    "p2": "We act as a trusted commercial link between mining companies and industrial buyers on one side, and approved suppliers in international markets on the other, with professional supply-chain management and clear technical and commercial communication that keeps specifications matched and contractual terms met."
+    "p2": "We act as a trusted commercial link between mining companies and industrial buyers on one side, and approved suppliers in international markets on the other, with professional supply-chain management and clear technical and commercial communication that keeps specifications matched and contractual terms met.",
+    "pill": "ABOUT US — من نحن",
+    "caption": "Mining site — Aswan"
   },
   "services": {
     "eyebrow": "SERVICES",
@@ -271,6 +274,27 @@
   "field": {
     "eyebrow": "From the field",
     "h2": "On site: exploration and drilling",
-    "lead": "Photos from the field: ore, drilling work, surveying and the steps through to the doré bar."
+    "lead": "Photos from the field: ore, drilling work, surveying and the steps through to the doré bar.",
+    "pill": "FIELD OPERATIONS — من مواقع العمل",
+    "items": [
+      {
+        "img": "/img/f1-site.jpg",
+        "place": "Aswan site",
+        "title": "Drilling inside the mine",
+        "desc": "Extraction and preparation of mining layers across the exploration areas"
+      },
+      {
+        "img": "/img/f2-survey.jpg",
+        "place": "Eastern Desert",
+        "title": "Survey area",
+        "desc": "Geological survey work and assessment of ore reserves"
+      },
+      {
+        "img": "/img/f3-team.jpg",
+        "place": "Access road",
+        "title": "Exploration team on site",
+        "desc": "Geologists and field engineers during survey and assessment"
+      }
+    ]
   }
 }

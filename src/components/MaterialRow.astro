@@ -1,0 +1,39 @@
+---
+import { url } from '../lib/site.js'
+const { p, gallery, idx } = Astro.props
+const imgs = (gallery && gallery.length ? gallery : ['/img/p1c.jpg']).map(url)
+---
+<div class:list={['reveal', 'mrow', idx % 2 && 'rev']}>
+  <div class="mrow-media">
+    <div class="mrow-inner">
+      <div class="mrow-main"><img src={imgs[0]} alt={p.title} /></div>
+      {imgs.length > 1 && (
+        <div class="thumbs" role="tablist" aria-label={p.title}>
+          {imgs.map((src, i) => (
+            <button type="button" class={i === 0 ? 'on' : ''} aria-pressed={String(i === 0)}>
+              <img src={src} alt="" loading="lazy" />
+            </button>
+          ))}
+        </div>
+      )}
+      {imgs.length > 1 && (
+        <div class="mrow-arrows">
+          <button type="button" aria-label="prev">&#8249;</button>
+          <button type="button" aria-label="next">&#8250;</button>
+        </div>
+      )}
+    </div>
+  </div>
+  <div class="mrow-body">
+    <span class="mnum">{String(idx + 1).padStart(2, '0')}</span>
+    <h3>{p.title}</h3>
+    {p.sub && <em>{p.sub}</em>}
+    <p>{p.text}</p>
+    {p.specs && (
+      <ul class="specs">
+        {p.specs.map((sp) => <li>{sp}</li>)}
+      </ul>
+    )}
+    {p.note && <p class="note">{p.note}</p>}
+  </div>
+</div>

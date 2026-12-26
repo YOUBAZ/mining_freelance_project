@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro'
+import Header from '../../components/Header.astro'
+import Hero from '../../components/Hero.astro'
+import About from '../../components/About.astro'
+import Field from '../../components/Field.astro'
+import Materials from '../../components/Materials.astro'
+import Equipment from '../../components/Equipment.astro'
+import Services from '../../components/Services.astro'
+import Trade from '../../components/Trade.astro'
+import Process from '../../components/Process.astro'
+import Why from '../../components/Why.astro'
+import Contact from '../../components/Contact.astro'
+import Footer from '../../components/Footer.astro'
+import WhatsAppFab from '../../components/WhatsAppFab.astro'
+import { LANGS, getDict } from '../../lib/site.js'
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }))
+}
+
+const { lang } = Astro.params
+const t = getDict(lang)
+---
+<Base lang={lang} t={t}>
+  <Header t={t} lang={lang} />
+  <Hero t={t} />
+  <About t={t} />
+  <Field t={t} />
+  <Materials t={t} />
+  <Equipment t={t} />
+  <Services t={t} />
+  <Trade t={t} />
+  <Process t={t} />
+  <Why t={t} />
+  <Contact t={t} lang={lang} />
+  <Footer t={t} lang={lang} />
+  <WhatsAppFab lang={lang} />
+</Base>

@@ -1,0 +1,15 @@
+---
+import { url } from '../lib/site.js'
+const { t } = Astro.props
+---
+<div class="hero">
+  <img src={url('/img/hero.jpg')} alt={t.hero.alt} />
+  <div class="wrap inner">
+    <h1>{t.hero.h1}</h1>
+    <p>{t.hero.p}</p>
+    <div class="cta">
+      <a class="btn solid" href="#materials">{t.hero.primary}</a>
+      <a class="btn" href="#contact">{t.hero.secondary}</a>
+    </div>
+  </div>
+</div>

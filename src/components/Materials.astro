@@ -1,0 +1,19 @@
+---
+import MaterialRow from './MaterialRow.astro'
+import { MATERIAL_GALLERIES } from '../lib/site.js'
+const { t } = Astro.props
+const P = t.products
+const M = P.materials
+---
+<section id="materials">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">{M.eyebrow || P.eyebrow}</div>
+      <h2>{M.title}</h2>
+      <p class="lead">{M.lead}</p>
+    </div>
+    <div class="mrows">
+      {M.items.map((p, i) => <MaterialRow p={p} idx={i} gallery={MATERIAL_GALLERIES[i]} />)}
+    </div>
+  </div>
+</section>

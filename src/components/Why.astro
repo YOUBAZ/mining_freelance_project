@@ -1,0 +1,19 @@
+---
+const { t } = Astro.props
+---
+<section>
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">{t.why.eyebrow}</div>
+      <h2>{t.why.h2}</h2>
+    </div>
+    <div class="why">
+      {t.why.items.map((r, i) => (
+        <div class:list={['reveal', i && `d${i}`]}>
+          <h3>{r.title}</h3>
+          <p>{r.text}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

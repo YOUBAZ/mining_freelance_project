@@ -1,0 +1,28 @@
+---
+// The root only forwards to the default language (Arabic).
+import { SITE, url } from '../lib/site.js'
+const ar = url('/ar/')
+const en = url('/en/')
+const favicon =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath d='M60 5 L109 33 L109 87 L60 115 L11 87 L11 33 Z' fill='%230C0C0D' stroke='%23C8A15A' stroke-width='6'/%3E%3Cpath d='M33 79 L33 42 L60 65 L87 42 L87 79' fill='none' stroke='%23C8A15A' stroke-width='11'/%3E%3C/svg%3E"
+---
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MAE Metals Group</title>
+    <link rel="icon" href={favicon} />
+    <meta name="theme-color" content="#0C0C0D" />
+    <link rel="canonical" href={SITE + '/ar/'} />
+    <link rel="alternate" hreflang="ar" href={SITE + '/ar/'} />
+    <link rel="alternate" hreflang="en" href={SITE + '/en/'} />
+    <link rel="alternate" hreflang="x-default" href={SITE + '/ar/'} />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content={`0; url=${ar}`} />
+    <script is:inline set:html={`location.replace(${JSON.stringify(ar)} + location.hash)`} />
+  </head>
+  <body>
+    <p><a href={ar}>العربية</a> &middot; <a href={en}>English</a></p>
+  </body>
+</html>

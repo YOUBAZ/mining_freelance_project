@@ -1,0 +1,16 @@
+---
+import { url } from '../lib/site.js'
+const { t } = Astro.props
+---
+<section class="trade">
+  <div class="wrap tgrid">
+    <div class="reveal tcopy">
+      <div class="eyebrow">{t.trade.eyebrow}</div>
+      <h2>{t.trade.h2}</h2>
+      <p class="lead">{t.trade.p}</p>
+    </div>
+    <div class="reveal d1 timg">
+      <img src={url('/img/trade.jpg')} alt="" loading="lazy" />
+    </div>
+  </div>
+</section>
